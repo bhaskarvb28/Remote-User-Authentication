@@ -1,0 +1,112 @@
+/* ===== App Container ===== */
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  height: 100vh;
+  width: 100%;
+  background-color: #0f0f11;
+}
+
+/* ===== Left Section ===== */
+.app-container .left {
+  flex: 1;
+  padding: 60px 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(180deg, #131316, #0f0f11);
+  border-right: 1px solid #1c1c1e;
+  box-shadow: inset -1px 0 0 #1c1c1e;
+  overflow-y: auto;
+}
+
+.left h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 25px;
+  letter-spacing: 0.5px;
+}
+
+.left ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.left li {
+  margin-bottom: 30px;
+  position: relative;
+  padding-left: 25px;
+}
+
+.left li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  color: #7b5cff;
+  font-size: 1.4rem;
+}
+
+.left h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 8px;
+  transition: color 0.2s ease;
+}
+
+.left h3:hover {
+  color: #9d83ff;
+}
+
+.left p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #a0a0a0;
+  margin: 0;
+}
+
+/* ===== Right Section ===== */
+.app-container .right {
+  flex: 1.1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #111113;
+  padding: 60px;
+  box-shadow: inset 1px 0 0 #1c1c1e;
+}
+
+/* ===== Loading State ===== */
+p {
+  color: #bbb;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 900px) {
+  .app-container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .app-container .left,
+  .app-container .right {
+    width: 100%;
+    padding: 40px 25px;
+    border: none;
+    box-shadow: none;
+  }
+
+  .app-container .right {
+    border-top: 1px solid #1c1c1e;
+  }
+
+  .left li::before {
+    font-size: 1rem;
+    top: 5px;
+  }
+}

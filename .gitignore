@@ -1,0 +1,49 @@
+# ===== Node =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== Environment Files =====
+.env
+.env.local
+.env.*.local
+
+# ===== Logs =====
+logs
+*.log
+log.*
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+
+# ===== Build Outputs =====
+dist/
+build/
+out/
+
+# ===== Cache =====
+.cache/
+.vite/
+.next/
+.nuxt/
+.svelte-kit/
+coverage/
+*.tsbuildinfo
+
+# ===== IDEs =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== Temporary =====
+tmp/
+temp/
+*.tmp

@@ -1,0 +1,18 @@
+[
+  {
+    "username": "boss",
+    "email": "lzyengineers@gmail.com",
+    "password": "$2b$10$C0FaiU/2UlQaQ2kyMWdpS.IK0frfeO9BPJJc8ByWMKAZ2qxL2noj2",
+    "authMethod": "2fa",
+    "verified": true,
+    "disabled": false,
+    "createdAt": "2025-10-17T03:25:14.158Z"
+  },
+  {
+    "username": "bhaskar",
+    "password": "$2b$10$InBI9PCck50JiauBmT.xqui89r6JnBv1npJIfXIN5JA8fdLU8FLi6",
+    "createdAt": "2025-10-17T03:32:32.410Z",
+    "authMethod": "password",
+    "disabled": false
+  }
+]
